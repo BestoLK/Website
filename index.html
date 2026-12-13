@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website</title>
+  <meta name="description" content="A simple, fast, static website published with GitHub Pages." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-name">Website</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Static &middot; Fast &middot; Free to host</p>
+        <h1>A simple website,<br />live on GitHub Pages.</h1>
+        <p class="lead">
+          No build step, no dependencies, no framework. Just clean HTML, CSS and a
+          sprinkle of JavaScript &mdash; ready to publish in under a minute.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See what's inside</a>
+          <a class="btn btn-ghost" href="https://github.com/BestoLK/Website" target="_blank" rel="noopener">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          This repository hosts a lightweight single-page site. Everything is served
+          directly from the repository root, so any change you push becomes a live
+          update within a minute or two.
+        </p>
+        <ul class="feature-grid">
+          <li class="card">
+            <h3>Zero dependencies</h3>
+            <p>No package manager, no bundler, no lockfiles to keep in sync.</p>
+          </li>
+          <li class="card">
+            <h3>Responsive by default</h3>
+            <p>Fluid layout that works from small phones up to widescreen desktops.</p>
+          </li>
+          <li class="card">
+            <h3>Accessible</h3>
+            <p>Semantic landmarks, keyboard-friendly navigation and reduced-motion support.</p>
+          </li>
+          <li class="card">
+            <h3>Easy to extend</h3>
+            <p>Add a page by copying <code>index.html</code> and linking it from the nav.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work" class="section section-alt reveal">
+      <div class="container">
+        <h2>Work</h2>
+        <p>Three example projects to show how cards and typography behave.</p>
+        <div class="project-grid">
+          <article class="card project">
+            <h3>Project One</h3>
+            <p>A short description of what this project does and why it exists.</p>
+            <a class="link" href="#">Read more &rarr;</a>
+          </article>
+          <article class="card project">
+            <h3>Project Two</h3>
+            <p>Another placeholder entry. Swap in your own title, text and link.</p>
+            <a class="link" href="#">Read more &rarr;</a>
+          </article>
+          <article class="card project">
+            <h3>Project Three</h3>
+            <p>Keep descriptions to one or two lines so the grid stays tidy.</p>
+            <a class="link" href="#">Read more &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Update these links with your own profiles and addresses.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:hello@example.com">Email me</a>
+          <a class="btn btn-ghost" href="https://github.com/BestoLK" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2025</span> Website. Licensed under Apache-2.0.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
